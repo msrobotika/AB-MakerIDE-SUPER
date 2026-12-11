@@ -7,7 +7,7 @@
     "lint": "eslint app.js frontend/ activity.js board_trials.js simulator.js"
   },
   "devDependencies": {
-    "eslint": "10.13.0",
+    "eslint": "10.16.0",
     "globals": "17.13.0",
     "prettier": "3.9.10"
   }
